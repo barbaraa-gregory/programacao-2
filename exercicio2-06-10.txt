@@ -1,0 +1,39 @@
+numeros = []
+
+n1 = int(input("digite o primeiro numero da lista: "))
+numeros.append(n1)
+
+n2 = int(input("digite o segundo numero da lista: "))
+numeros.append(n2)
+
+n3 = int(input("digite o terceiro numero da lista: "))
+numeros.append(n3)
+
+n4 = int(input("digite o quarto numero da lista: "))
+numeros.append(n4)
+
+n5 = int(input("digite o quinto numero da lista: "))
+numeros.append(n5)
+
+print(numeros)
+
+print("busque um valor")
+buscar = int(input("escolha um valor para remover: "))
+if buscar in numeros: 
+    print("valor existe")
+
+else:
+    print("valor inesistente")
+print(numeros.index(buscar))
+
+print("digite o indice do numero que deseja excluir: ")
+excluir = int(input())
+
+if excluir in numeros:
+    item = numeros.pop(excluir)
+    print(item)
+    print(numeros)
+
+else: 
+    print("nao foi possivel encontrar o indice")
+	
