@@ -1,0 +1,151 @@
+m = []
+    
+print("digite os numeros(9) da sua matriz para comecar")
+
+
+for i in range (3):
+    linha = []
+    
+    for j in range (3):
+        x = int(input("digite o numero: "))
+        
+        linha.append(x)
+        
+    m.append(linha)    
+    
+while True:
+    
+    print("------------menu------------")
+    
+    print("1 | Mostrar ")
+    
+    print("2 | Buscar")
+    
+    print("3 | Alterar")
+    
+    print("4 | Deletar")
+    
+    print("5 | Somar a Diagonal Principal")
+    
+    print("6 | Somar a Diagonal Secundária")
+    
+    print("7 | Somar as Duas Diagonais")
+    
+    print("8 | Sair")
+    
+    print("----------------------------")
+    
+    op = input("digite a opcao: ")
+    
+    
+    
+    
+    if op == "1":
+        
+        print("mostrar")
+          
+        if len(m) == 0:
+           
+            print("termine de preencher a matriz")
+        
+        else:
+            for linha in m:
+            
+                print(linha)
+        
+        
+        
+    
+    elif op == "2":
+        
+        print("buscar")
+        
+        i = int(input("digite a linha: "))
+        j = int(input("digite a coluna: "))
+        print(m[i][j])
+        
+        
+        
+    
+    elif op == "3":
+        
+        print("alterar")
+        
+        i = int(input("digite a linha: "))
+        j = int(input("digite a coluna: "))
+        x = int(input("digite o numero novo: "))
+        
+        m[i][j] = x 
+        print(m)
+        
+      
+        
+        
+    elif op == "4":
+        
+        print("deletar")
+        
+        i = int(input("digite a linha: "))
+        j = int(input("digite a coluna: "))
+        
+        m[i][j] = None
+            
+        for linha in m:
+            print(linha)
+        
+          
+        
+        
+    elif op == "5":
+        
+        print("somar a diagonal principal")
+        
+        soma_principal = 0
+        
+        for i in range(3):
+            
+            if m[i][i] is not None: 
+                soma_principal = soma_principal + m[i][i]
+            
+        print(f"soma da diagonal principal: {soma_principal}")
+        
+        
+        
+    
+    elif op == "6":
+        
+        print("somar a diagonal secundária")
+        
+        soma_secundaria = 0
+        
+        for i in range(3):
+            
+            if m[i][2-i] is not None: 
+                soma_secundaria = soma_secundaria + m[i][2 - i]
+            
+        print(f"soma da diagonal Secundaria: {soma_secundaria}")
+        
+        
+        
+    
+    elif op == "7":
+        
+        print("somar as duas diagonais")
+        
+        soma_total = soma_principal + soma_secundaria
+        print(f"soma das duas diagonais: {soma_total}")
+        
+        
+        
+    
+    elif op == "8":
+        
+        print("sair")
+        break
+    
+   
+   
+   
+    else:
+        
+        print("opcao inesistente")

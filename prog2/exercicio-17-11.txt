@@ -1,0 +1,7 @@
+import json
+
+aluno = {"nome": "Barbara", "idade": 16, "turma": "tds2"}
+
+with open("aluno.txt", "a", encoding = "utf-8") as arquivo: 
+    for chave, valor in aluno.items():
+        arquivo.write(f"{chave}: {valor} \n")
